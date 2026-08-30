@@ -1,6 +1,6 @@
 [package]
 name = "kubectl_completion"
-version = "0.1.1"
+version = "0.1.2"
 edition = "2021"
 publish = false
 description = "Native zshrs plugin for kubectl completion (delegates to cobra kubectl __complete)"
