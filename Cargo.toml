@@ -1,6 +1,6 @@
 [package]
 name = "kubectl_completion"
-version = "0.1.3"
+version = "0.1.4"
 edition = "2021"
 publish = false
 description = "Native zshrs plugin for kubectl completion (delegates to cobra kubectl __complete)"
@@ -13,4 +13,4 @@ name = "kubectl_completion"
 crate-type = ["cdylib", "rlib"]
 
 [dependencies]
-znative = "0.12"
+znative = "0.13"
